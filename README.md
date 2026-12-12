@@ -87,7 +87,7 @@ Robot and environment files used internally by the simulator are tracked under
 - **DexGraspNet:** [download DexGraspNet](https://pku-epic.github.io/DexGraspNet/).
   This project uses CoACD-processed meshes at
   `assets/dexgraspnet_objects/objects/<object-id>/coacd/decomposed.obj`.
-- **Custom objects:** [download the custom object archive](https://drive.google.com/file/d/1LTIz7IBYkk5Ka1KP6Q3Qrp6kMgn_n2SD/view?usp=sharing)
+- **Custom objects:** [download the custom object archive](https://www.research-collection.ethz.ch/bitstreams/0a6c84c5-c69c-4724-bd49-e7ede5c102ce/download)
   and extract it so that the object files are under `assets/custom_objects/`.
 
 Put them in the repository-level `assets/` directory. Below is the directory stucture assumed by the package:
